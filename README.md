@@ -56,3 +56,7 @@ If GitHub asks for login:
 •	Username: Your GitHub username
 •	Password: Your Personal Access Token (PAT)
 (Not your GitHub password)
+
+# All Done! 
+You now have a complete Git project with +2 commits successfully pushed to GitHub.
+
