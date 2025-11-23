@@ -6,7 +6,7 @@ Git & GitHub Workflow (8-Step Guide)
 This repository demonstrates a simple and practical Git & GitHub workflow using Git Bash. Follow all 8 steps to understand local version control, commits, and pushing to a GitHub remote repository.
 
 ## STEP 1 — Create a folder, go inside it, and initialize Git
-mkdir git-assignment && cd git-assignment
+example : mkdir git-assignment && cd git-assignment
 git init
 
 ## STEP 2 — Configure Git (Run once on your computer)
